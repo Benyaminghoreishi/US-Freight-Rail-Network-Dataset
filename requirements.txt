@@ -1,0 +1,12 @@
+# Dependencies imported by the five published pipeline scripts and validation scripts.
+# Versions are not pinned yet; replace with the actual versions used for reproduction
+# before archiving a reproducible software release.
+numpy
+pandas
+geopandas
+networkx
+shapely
+scipy
+scikit-learn
+matplotlib
+seaborn
