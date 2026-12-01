@@ -173,6 +173,3 @@ Node throughput is credited at most once per route in each processing chunk. How
 2. Open `13_Resiliency/FAF/Processed_Data/County_Level/` for the principal freight and graph outputs.
 3. For the source FAF and allocation factors, open `13_Resiliency/FAF/Downloaded_Data/`.
 4. If a file is missing, search by its exact basename (for example `rail_od_paths_daily_COMBINED.csv`); code locations are *expected paths*, not a live directory inventory.
-5. Do not move or rename local data merely to match this document: the existing production scripts rely on their current file paths.
-
-**Source for this documentation:** the five Python files in this GitHub repository. No processing scripts or local paths were changed when this document was added.
