@@ -21,7 +21,7 @@ python validation/Paper1_Validation_Run.py --data-dir "/path/to/County_Level" --
 python validation/Paper1_Network_Join_Diagnostics.py --data-dir "/path/to/County_Level"
 ```
 
-A full validation attempt can be performed with:
+To perform extended validation, including link-flow reconstruction, run:
 
 ```bash
 python validation/Paper1_Validation_Run.py --data-dir "/path/to/County_Level" --mode full
@@ -35,4 +35,4 @@ python validation/Paper1_Validation_Run.py --data-dir "/path/to/County_Level" --
 - These scripts do not validate assignment against observed carrier routes or measured track traffic.
 - Preserve the unedited validation outputs (including any warnings) with the final research archive.
 
-The workflow's existing hard-coded input paths still need to be standardized in the five production scripts before claiming a plug-and-play end-to-end release. Tested package versions also remain to be recorded.
+The processing scripts use the original project directory structure. Input datasets should be organized according to the paths defined in those scripts. Fully tested dependency versions for the end-to-end workflow remain to be documented.
