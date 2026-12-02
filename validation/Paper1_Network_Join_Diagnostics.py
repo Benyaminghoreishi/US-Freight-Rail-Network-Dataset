@@ -1,12 +1,12 @@
-"""Paper 1: investigate topology warnings and choose a SAFE key for joining
-source network links to sorted exported link flows. NO source files are modified.
+"""Paper 1: investigate topology warnings and identify a reliable key for joining
+source network links to sorted exported link flows. Source files are not modified.
 
 Run:
     python Paper1_Network_Join_Diagnostics.py --data-dir "C:\\...\\FAF\\Processed_Data\\County_Level"
 
 Requires: pandas, geopandas
-The result folder is inside your HOME folder, not Box.
-This is FAST: it reads only the two GeoPackages, not the 10M routing rows.
+Results are written to ~/Paper1_Validation_Results_Diagnostics.
+By default, only the network and link-flow GeoPackages are read; the routed CSV is scanned only with --scan-empty.
 """
 from __future__ import annotations
 import argparse
