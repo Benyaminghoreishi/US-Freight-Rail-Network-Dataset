@@ -3,14 +3,14 @@ PAPER 1 | Validation of the existing 2024 US freight-rail baseline.
 
 Does NOT rerun assignment, edit data, or change any original files.
 
-Requirements (in the same Python environment as your rail project):
+Requirements (in the Python environment used for the freight-rail workflow):
     pip install pandas numpy geopandas networkx
 
 Run (Windows example):
     python Paper1_Validation_Run.py --data-dir "C:\\...\\FAF\\Processed_Data\\County_Level" --mode quick
     python Paper1_Validation_Run.py --data-dir "C:\\...\\FAF\\Processed_Data\\County_Level" --mode full
 
-If using Spyder/Jupyter Run File, edit DATA_DIR below to your actual directory.
+For IDE execution (e.g., Spyder/Jupyter), set DATA_DIR to the processed-data directory.
 
 QUICK: full national accounting, network integrity, OD uniqueness, sampled
        county-allocation checks and sampled shortest-path checks.
@@ -41,7 +41,7 @@ import networkx as nx
 
 # ------------------ SET THIS IF RUNNING IN AN IDE ------------------
 DATA_DIR = r""  # e.g. r"C:\Users\...\FAF\Processed_Data\County_Level"
-MODE = "quick"  # "quick" first; then "full" for journal-quality link-flow comparison
+MODE = "quick"  # "quick" runs sampled checks; "full" adds link-flow reconstruction
 CHUNK_SIZE = 25000
 SAMPLE_COUNTY_PER_CHUNK = 4
 SAMPLE_ROUTE_PER_CHUNK = 3
